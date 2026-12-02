@@ -15,11 +15,10 @@ spec:
       labels:
         app: backend
     spec:
-      imagePullSecrets:
-        - name: ghcr-creds
+
       containers:
         - name: backend
-          image: ghcr.io/gurk121/module_6_part3-backend:717b46288a75c100649536bf0b63ec11977bbc70
+          image: ghcr.io/gurk121/module_6_part3-backend:50e719c3709d5ad7589e0a42cdd4a584fac3cb94
           imagePullPolicy: IfNotPresent
           ports:
             - name: http

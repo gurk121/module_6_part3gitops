@@ -14,11 +14,10 @@ spec:
       labels:
         app: transactions-sync
     spec:
-      imagePullSecrets:
-        - name: ghcr-creds
+
       containers:
         - name: syncer
-          image: ghcr.io/gurk121/module_6_part3-syncer:717b46288a75c100649536bf0b63ec11977bbc70
+          image: ghcr.io/gurk121/module_6_part3-syncer:50e719c3709d5ad7589e0a42cdd4a584fac3cb94
           env:
             - name: SRC_URI
               value: mongodb://mongo-backend:27017
